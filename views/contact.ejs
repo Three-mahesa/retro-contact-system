@@ -1,0 +1,60 @@
+<div class="ticker">
+  ▶ DAFTAR KONTAK &nbsp;|&nbsp; TOTAL: <%= contacts.length  %> KONTAK &nbsp;|&nbsp; KLIK DETAIL UNTUK
+  INFO LENGKAP ◀
+</div>
+<% if (msg.length !== 0) { %>
+ <div class="success-msg">
+  <%= msg  %>
+ </div>
+<% } %>
+
+<% if (contacts.length === 0) { %>
+ 
+    <main>
+  <div class="retro-card">
+    <div class="stamp">◈ KONTAK</div>
+    <h2>SEMUA KONTAK</h2>
+        <a href="/contact/add" class="btn" style="display: inline-block; margin-bottom: 5px;">[ ADD ]</a>
+    <div class="table-wrapper">
+      <div class="empty-state">
+    Data kontak kosong
+  </div>
+    </div>
+  </div>
+</main>
+ 
+<% } else { %>
+
+
+<main>
+  <div class="retro-card">
+    <div class="stamp">◈ KONTAK</div>
+    <h2>SEMUA KONTAK</h2>
+    <a href="/contact/add" class="btn" style="display: inline-block; margin-bottom: 5px;">[ ADD ]</a>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>NO</th>
+            <th>NAMA</th>
+            <th>NOMER HP</th>
+            <th>AKSI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% contacts.forEach((contact,i) => { %>
+          <tr>
+            <td><%= i + 1 %></td>
+            <td><%= contact.nama %> </td>
+            <td><%= contact.nohp %> </td>
+            <td class="text-center">
+              <a class="btn" href="/contact/<%= contact.nama %>">[ DETAIL ]</a>
+            </td>
+          </tr>
+         <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<% } %>

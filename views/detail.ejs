@@ -1,0 +1,52 @@
+<div class="ticker">
+  ✦ VINTAGE DIRECTORY • CARD EDITION • PRESERVED WITH ANALOGUE CHARM ✦
+</div>
+
+<main>
+  <% if (!contact) { %>
+    <div class="retro-card">
+      <h2>▸ Contact Not Found</h2>
+      <div class="divider"></div>
+      <div class="modal-row">
+        <div class="modal-val">
+          Data kontak tidak ada. <a href="/contact">Kembali ke daftar kontak</a>
+        </div>
+      </div>
+    </div>
+  <% } else { %>
+    <!-- SATU CARD KONTAK (RETRO CARD) -->
+    <div class="retro-card">
+      <div class="stamp">✦ VERIFIED CARD ✦</div>
+      <h2>▸ Personal Contact</h2>
+      <div class="divider"></div>
+
+      <!-- Detail contact: nama, nomor hp, gmail, alamat -->
+      <div class="modal-row">
+        <div class="modal-label">Nama</div>
+        <div class="modal-val"><%= contact.nama %></div>
+      </div>
+
+      <div class="modal-row">
+        <div class="modal-label">Nomor HP</div>
+        <div class="modal-val">+62 <%= contact.nomer %></div>
+      </div>
+
+      <% if (contact.gmail && contact.gmail !== '') { %>
+        <div class="modal-row">
+          <div class="modal-label">Gmail</div>
+          <div class="modal-val"><%= contact.gmail %></div>
+        </div>
+      <% } %>
+
+      <% if (contact.alamat && contact.alamat !== '') { %>
+        <div class="modal-row">
+          <div class="modal-label">Alamat</div>
+          <div class="modal-val"><%= contact.alamat %></div>
+        </div>
+      <% } %>
+      <a class="btn" href="/contact/delete/<%= contact.nama %>" onclick="return confirm('Sure')">[ DELETE ]</a>
+      <a class="btn" href="/contact/edit/<%= contact.nama %>">[ EDIT ]</a>
+      <a href="/contact" class="btn">BACK</a>
+    </div>
+  <% } %>
+</main>

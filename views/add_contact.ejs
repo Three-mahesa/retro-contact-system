@@ -1,0 +1,91 @@
+  <div class="ticker">
+    ▶ TAMBAH KONTAK &nbsp;|&nbsp; ISI SEMUA KOLOM YANG WAJIB &nbsp;|&nbsp; TANDA * = WAJIB DIISI ◀
+  </div>
+
+  <form method="post" action="/contact">
+  <main>
+    <div class="retro-card">
+      <div class="stamp">◈ FORMULIR</div>
+      <h2>TAMBAH KONTAK BARU</h2>
+
+      <% if (typeof errors != 'undefined') { %>
+       <div class="error-msg show">
+        <ul>
+          <% errors.forEach(salah => { %>
+           <li> <%= salah.msg %></li>
+          <% }) %>
+        </ul>
+       </div>
+      <% } %>
+      <div id="notif" class="notif"></div>
+
+      <div class="section-title">── IDENTITAS ──</div>
+
+      <div class="form-group">
+        <label class="form-label" for="nama">Nama Lengkap *</label>
+        <input
+          class="form-input"
+          type="text"
+          id="nama"
+          placeholder="Masukkan nama lengkap..."
+          autocomplete="off"
+          name="nama"
+          required
+        >
+        <div class="error-msg" id="err-nama">✖ Nama tidak boleh kosong</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="gmail">Gmail</label>
+        <input
+          class="form-input"
+          type="email"
+          id="gmail"
+          placeholder="contoh@gmail.com"
+          autocomplete="off"
+          name="gmail"
+        >
+        <div class="form-hint">* Opsional — kosongkan jika tidak ada</div>
+      </div>
+
+      <hr class="form-divider">
+      <div class="section-title">── KONTAK ──</div>
+
+      <div class="form-group">
+        <label class="form-label" for="nomer">Nomor HP *</label>
+        <input
+          class="form-input"
+          type="text"
+          id="nomer"
+          placeholder="08xxxxxxxxxx"
+          autocomplete="off"
+          maxlength="15"
+          name="nomer"
+          required
+        >
+        <div class="form-hint">* Format Indonesia — contoh: 081234567890</div>
+      </div>
+
+      <hr class="form-divider">
+      <div class="section-title">── LOKASI ──</div>
+
+      <div class="form-group">
+        <label class="form-label" for="alamat">Alamat</label>
+        <input
+          class="form-input"
+          type="text"
+          id="alamat"
+          placeholder="Jl. contoh No. 1, Kota..."
+          autocomplete="off"
+          name="alamat"
+        >
+        <div class="error-msg" id="err-alamat">✖ Alamat tidak boleh kosong</div>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn-submit" type="submit">[ SIMPAN KONTAK ]</button>
+        <button class="btn-reset" onclick="resetForm()">[ RESET ]</button>
+      </div>
+    </div>
+  </main>
+</form>

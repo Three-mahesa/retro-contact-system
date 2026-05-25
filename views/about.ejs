@@ -1,0 +1,191 @@
+<div class="ticker">
+  ▶ HALAMAN TENTANG &nbsp;|&nbsp; RETRO CONTACT SYSTEM &nbsp;|&nbsp; BUILD: 2025 &nbsp;|&nbsp; NODE.JS + EXPRESS &nbsp;|&nbsp; PORT: 3000
+  ◀
+</div>
+
+<main>
+
+  <!-- HERO CARD -->
+  <div class="retro-card hero-card">
+    <div class="stamp">◈ TENTANG SISTEM</div>
+    <h1>RETRO<br />CONTACT<br />SYSTEM</h1>
+    <hr class="divider" />
+    <p>
+      Aplikasi manajemen kontak berbasis web yang dibangun di atas <strong>Node.js</strong>
+      dan <strong>Express.js</strong>. Dirancang untuk menyimpan, mengelola, dan menampilkan
+      data kontak secara efisien — dengan antarmuka bergaya terminal klasik era 1980-an.
+    </p>
+    <p>
+      Data disimpan dalam format <strong>JSON lokal</strong>, tanpa memerlukan database eksternal.
+      Cocok sebagai fondasi proyek web sederhana yang cepat dan mudah dijalankan.
+    </p>
+    <div style="margin-top: 1rem;">
+      <span class="badge">v1.0.0</span>
+      <span class="badge">PORT 3000</span>
+      <span class="badge">OPEN SOURCE</span>
+    </div>
+  </div>
+
+  <!-- FITUR -->
+  <div class="retro-card">
+    <h2>◈ FITUR UTAMA</h2>
+    <hr class="divider" />
+    <ul class="feature-list">
+      <li>
+        <strong>[ADD]</strong> Tambah kontak baru dengan form validasi otomatis — nama, email, nomor HP, dan alamat
+      </li>
+      <li>
+        <strong>[LIST]</strong> Tampilkan daftar semua kontak yang tersimpan dalam satu halaman
+      </li>
+      <li>
+        <strong>[DETAIL]</strong> Lihat detail lengkap per kontak secara individual
+      </li>
+      <li>
+        <strong>[EDIT]</strong> Perbarui data kontak yang sudah tersimpan kapan saja
+      </li>
+      <li>
+        <strong>[DELETE]</strong> Hapus kontak dari sistem dengan aman dan konfirmasi
+      </li>
+      <li>
+        <strong>[DUPLIKAT]</strong> Cek duplikat otomatis agar tidak ada nama kontak yang sama
+      </li>
+      <li>
+        <strong>[VALIDASI]</strong> Validasi format email dan nomor HP Indonesia secara real-time
+      </li>
+      <li>
+        <strong>[NOTIF]</strong> Flash message instan setelah setiap aksi berhasil dilakukan
+      </li>
+    </ul>
+  </div>
+
+  <!-- ROUTES -->
+  <div class="retro-card">
+    <h2>◈ ROUTING APLIKASI</h2>
+    <hr class="divider" />
+    <p>Daftar endpoint yang tersedia di sistem ini:</p>
+    <table class="route-table" style="width:100%; margin-top: 1rem; border-collapse: collapse;">
+      
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Halaman beranda</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/about</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Halaman ini — tentang aplikasi</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Daftar semua kontak</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact/add</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Form tambah kontak baru</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px; background: #2a5a2a;">POST</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Simpan kontak baru ke sistem</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact/:nama</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Detail kontak berdasarkan nama</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px;">GET</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact/edit/:nama</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Form edit data kontak</td>
+      </tr>
+      <tr>
+        <td><span class="badge" style="margin:2px; background: #5a2a2a;">DEL</span></td>
+        <td style="padding: 0.3rem 0.5rem;"><code>/contact/delete/:nama</code></td>
+        <td style="padding: 0.3rem 0.5rem; opacity: 0.8;">Hapus kontak dari sistem</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- TECH STACK -->
+  <div class="retro-card">
+    <h2>◈ TEKNOLOGI</h2>
+    <hr class="divider" />
+    <p>Stack yang digunakan dalam membangun sistem ini:</p>
+
+    <div style="margin-top: 0.8rem;">
+      <p style="opacity: 0.7; font-size: 0.8rem; margin-bottom: 0.3rem;">▸ RUNTIME & FRAMEWORK</p>
+      <span class="badge">NODE.JS</span>
+      <span class="badge">EXPRESS 4.x</span>
+    </div>
+
+    <div style="margin-top: 0.8rem;">
+      <p style="opacity: 0.7; font-size: 0.8rem; margin-bottom: 0.3rem;">▸ TEMPLATING</p>
+      <span class="badge">EJS</span>
+      <span class="badge">EXPRESS-EJS-LAYOUTS</span>
+    </div>
+
+    <div style="margin-top: 0.8rem;">
+      <p style="opacity: 0.7; font-size: 0.8rem; margin-bottom: 0.3rem;">▸ VALIDASI & SESSION</p>
+      <span class="badge">EXPRESS-VALIDATOR</span>
+      <span class="badge">EXPRESS-SESSION</span>
+      <span class="badge">CONNECT-FLASH</span>
+      <span class="badge">COOKIE-PARSER</span>
+    </div>
+
+    <div style="margin-top: 0.8rem;">
+      <p style="opacity: 0.7; font-size: 0.8rem; margin-bottom: 0.3rem;">▸ STORAGE</p>
+      <span class="badge">JSON FILE</span>
+    </div>
+  </div>
+
+  <!-- STRUKTUR DATA -->
+  <div class="retro-card">
+    <h2>◈ STRUKTUR DATA</h2>
+    <hr class="divider" />
+    <p>Setiap kontak disimpan dalam file <code>Data/contacts.json</code> dengan format:</p>
+    <pre style="
+      background: rgba(0,0,0,0.3);
+      border: 1px solid currentColor;
+      padding: 1rem;
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+      overflow-x: auto;
+      line-height: 1.6;
+    ">{
+  "nama"   : "Three Mahesa Agsa Ramadhan",
+  "gmail"  : "three@example.com",
+  "nomer"  : "081234567890",
+  "alamat" : "Batang, Jawa Tengah"
+}</pre>
+    <p style="margin-top: 0.8rem; opacity: 0.8; font-size: 0.85rem;">
+      ▸ Nama bersifat unik — sistem menolak duplikat secara otomatis.<br/>
+      ▸ Email divalidasi menggunakan library <code>express-validator</code>.<br/>
+      ▸ Nomor HP divalidasi sesuai format Indonesia (<code>id-ID</code>).
+    </p>
+  </div>
+
+  <!-- DEVELOPER -->
+  <div class="retro-card">
+    <h2>◈ DEVELOPER</h2>
+    <hr class="divider" />
+    <div style="display: flex; align-items: flex-start; gap: 1rem; flex-wrap: wrap;">
+      <div style="flex: 1; min-width: 200px;">
+        <p style="font-size: 1.1rem; font-weight: bold; letter-spacing: 2px;">THREE MAHESA AGSA RAMADHAN</p>
+        <p style="opacity: 0.8; margin-top: 0.3rem;">Backend Developer</p>
+        <p style="opacity: 0.7; font-size: 0.85rem;">📍 Batang, Jawa Tengah, Indonesia</p>
+      </div>
+    </div>
+    <hr class="divider" style="margin-top: 1rem;" />
+    <p style="opacity: 0.7; font-size: 0.85rem; margin-top: 0.5rem;">
+      Proyek ini dibuat sebagai bagian dari pembelajaran backend development
+      menggunakan JavaScript dan ekosistem Node.js. Dibangun dengan semangat
+      eksplorasi dan komitmen untuk terus berkembang.
+    </p>
+    <p style="margin-top: 0.8rem; font-style: italic; opacity: 0.9;">
+      "Build something. Learn from it. Ship it."
+    </p>
+  </div>
+
+</main>
